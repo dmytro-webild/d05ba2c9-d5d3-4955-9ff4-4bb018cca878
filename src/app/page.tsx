@@ -155,7 +155,7 @@ export default function LandingPage() {
         },
       ]}
       avatarText="Trusted by 10,000+ Innovators"
-      imageSrc="http://img.b2bpic.net/free-photo/artificial-intelligence-enabling-computers-replicate-human-brain-functioning-machine-learning-algorithms-used-computational-operations-based-data-pattern-recognition-3d-render-animation_482257-66074.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/artificial-intelligence-enabling-computers-replicate-human-brain-functioning-machine-learning-algorithms-used-computational-operations-based-data-pattern-recognition-3d-render-animation_482257-66074.jpg?_wi=1"
       imageAlt="Futuristic AI tools dashboard"
       mediaAnimation="slide-up"
       tagIcon={Lightbulb}
@@ -234,7 +234,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/incoming-call-screen-from-sale-close-up_169016-43183.jpg",
             imageAlt: "AI data analysis app",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/artificial-intelligence-enabling-computers-replicate-human-brain-functioning-machine-learning-algorithms-used-computational-operations-based-data-pattern-recognition-3d-render-animation_482257-66074.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/artificial-intelligence-enabling-computers-replicate-human-brain-functioning-machine-learning-algorithms-used-computational-operations-based-data-pattern-recognition-3d-render-animation_482257-66074.jpg?_wi=2",
           imageAlt: "AI content generator app screenshot",
         },
         {
